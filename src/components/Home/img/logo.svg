@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60">
+  <!-- Background Circle -->
+  <circle cx="30" cy="30" r="25" fill="#e8f5e9"></circle>
+
+  <!-- Leaf Shape -->
+  <path d="M20 35 C20 20, 40 18, 45 10 C50 25, 40 40, 20 35 Z" fill="#2e7d32"></path>
+
+  <!-- Medical Cross -->
+  <rect x="27" y="22" width="6" height="16" fill="white"></rect>
+  <rect x="22" y="27" width="16" height="6" fill="white"></rect>
+
+  <!-- Text -->
+  <text x="65" y="36" font-size="18" font-family="Arial, sans-serif" fill="#1b5e20" font-weight="bold">
+    Rural Health
+  </text>
+</svg>
